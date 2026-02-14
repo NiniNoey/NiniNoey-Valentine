@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เว็บฟังเพลง</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background-color: #ffe6f0;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      margin: 10px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff99cc;
+      color: white;
+    }
+    button:hover {
+      background-color: #ff66aa;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎵 Valentine Playlist</h1>
+
+  <!-- ใส่ไฟล์เพลงของคุณตรง src -->
+  <audio id="myAudio">
+    <source src="your-song.mp3" type="audio/mpeg">
+    เบราว์เซอร์ของคุณไม่รองรับเพลง HTML5
+  </audio>
+
+  <div>
+    <button onclick="playAudio()">▶️ เล่น</button>
+    <button onclick="pauseAudio()">⏸️ หยุด</button>
+  </div>
+
+  <script>
+    const audio = document.getElementById('myAudio');
+
+    function playAudio() {
+      audio.play();
+    }
+
+    function pauseAudio() {
+      audio.pause();
+    }
+  </script>
+  
+</body>
+</html>
